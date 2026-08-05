@@ -1,0 +1,15 @@
+Ravi Kumar
+ravi@example.com | 555-0199
+
+SUMMARY
+Backend engineer building Django and React products.
+
+TECHNICAL SKILLS
+Python, Django, React, PostgreSQL, Docker, AWS, Git, REST API
+
+EXPERIENCE
+Software Engineer, Acme, 2022-2025
+Cut API latency 40% and scaled to 10000 daily users.
+
+EDUCATION
+B.E. Computer Science, 2022

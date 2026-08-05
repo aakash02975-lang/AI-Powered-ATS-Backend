@@ -1,0 +1,1 @@
+This is a sample resume with Python and Django skills.
